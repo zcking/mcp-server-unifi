@@ -2,6 +2,10 @@
 
 A server implementation for managing and controlling UniFi network devices through MCP (Management Control Protocol). This server enables natural language interactions with your UniFi network using AI agents like Goose and Claude by wrapping the UniFi Network API.
 
+<a href="https://glama.ai/mcp/servers/@zcking/mcp-server-unifi">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@zcking/mcp-server-unifi/badge" alt="Server UniFi MCP server" />
+</a>
+
 ## Features
 
 - Query UniFi sites and devices using natural language through AI agents
@@ -84,4 +88,3 @@ The MCP Inspector will be available at http://localhost:5173 for testing and deb
     }
 }
 ```
-
